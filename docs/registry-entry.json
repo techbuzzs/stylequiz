@@ -1,0 +1,21 @@
+{
+  "id": "91",
+  "slug": "stylequiz",
+  "name": "Communication & Vibe Style Quiz",
+  "tagline": "Take a 12-question communication style quiz, get a shareable archetype card, and compare with a partner via link.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://stylequiz.004044.xyz",
+  "secondaryUrl": "https://stylequiz.004044.xyz",
+  "related": [
+    "92",
+    "94",
+    "95"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
